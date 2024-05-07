@@ -28,7 +28,7 @@ Este reglamento tiene el objetivo de asegurar la eficiencia, profesionalismo y c
 
 
 
-# ``**Aclaración**``
+# ``Aclaración``
 
 El presente reglamento interno podrá ser reformulado en caso de que se considere necesario y todos los miembros del equipo estén de acuerdo con dicha reforma. La reformulación de este reglamento se regirá por los siguientes procedimientos:
 
